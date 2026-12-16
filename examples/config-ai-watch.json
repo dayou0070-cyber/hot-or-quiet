@@ -1,0 +1,124 @@
+{
+  "sources": [
+    {
+      "name": "LINUX DO",
+      "type": "discourse",
+      "url": "https://linux.do",
+      "min_replies": 30,
+      "min_views": 1500
+    },
+    {
+      "name": "V2EX",
+      "type": "v2ex",
+      "url": "https://www.v2ex.com/api/topics/hot.json",
+      "min_replies": 20,
+      "min_views": 0
+    },
+    {
+      "name": "NodeSeek",
+      "type": "rss",
+      "url": "https://rss.nodeseek.com/",
+      "min_replies": 0,
+      "min_views": 0
+    },
+    {
+      "name": "奶昔论坛",
+      "type": "rss",
+      "url": "https://forum.naixi.net/forum.php?mod=rss",
+      "min_replies": 0,
+      "min_views": 0
+    },
+    {
+      "name": "Codex releases",
+      "type": "rss",
+      "url": "https://github.com/openai/codex/releases.atom",
+      "report_new": true
+    },
+    {
+      "name": "Claude Code releases",
+      "type": "rss",
+      "url": "https://github.com/anthropics/claude-code/releases.atom",
+      "report_new": true
+    },
+    {
+      "name": "Gemini CLI releases",
+      "type": "rss",
+      "url": "https://github.com/google-gemini/gemini-cli/releases.atom",
+      "report_new": true,
+      "exclude_keywords": [
+        "nightly",
+        "preview"
+      ]
+    },
+    {
+      "name": "OpenCode releases",
+      "type": "rss",
+      "url": "https://github.com/anomalyco/opencode/releases.atom",
+      "report_new": true,
+      "exclude_keywords": [
+        "process-daemon",
+        "opencode-native",
+        "preview"
+      ]
+    },
+    {
+      "name": "Cline releases",
+      "type": "rss",
+      "url": "https://github.com/cline/cline/releases.atom",
+      "report_new": true
+    },
+    {
+      "name": "Ollama releases",
+      "type": "rss",
+      "url": "https://github.com/ollama/ollama/releases.atom",
+      "report_new": true
+    },
+    {
+      "name": "ComfyUI releases",
+      "type": "rss",
+      "url": "https://github.com/Comfy-Org/ComfyUI/releases.atom",
+      "report_new": true
+    },
+    {
+      "name": "OpenAI SDK releases",
+      "type": "rss",
+      "url": "https://github.com/openai/openai-python/releases.atom",
+      "report_new": true
+    },
+    {
+      "name": "yt-dlp releases",
+      "type": "rss",
+      "url": "https://github.com/yt-dlp/yt-dlp/releases.atom",
+      "report_new": true
+    }
+  ],
+  "include_keywords": [],
+  "exclude_keywords": [],
+  "urgent_keywords": [
+    "限时",
+    "截止",
+    "免费",
+    "福利",
+    "抽奖",
+    "羊毛",
+    "优惠码",
+    "兑换码",
+    "free",
+    "giveaway",
+    "deadline",
+    "limited time",
+    "coupon",
+    "promo code"
+  ],
+  "min_replies": 20,
+  "min_views": 1000,
+  "warming_min_reply_delta": 15,
+  "warming_min_view_delta": 800,
+  "max_age_hours": 72,
+  "urgent_max_age_hours": 48,
+  "urgent_min_replies": 3,
+  "urgent_min_views": 300,
+  "warming_max_age_hours": 168,
+  "cooldown_hours": 6,
+  "limit": 20
+}

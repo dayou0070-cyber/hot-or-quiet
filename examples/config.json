@@ -1,0 +1,54 @@
+{
+  "sources": [
+    {
+      "name": "LINUX DO",
+      "type": "discourse",
+      "url": "https://linux.do",
+      "min_replies": 30,
+      "min_views": 1500
+    },
+    {
+      "name": "V2EX",
+      "type": "v2ex",
+      "url": "https://www.v2ex.com/api/topics/latest.json",
+      "min_replies": 20,
+      "min_views": 0
+    },
+    {
+      "name": "NodeSeek",
+      "type": "rss",
+      "url": "https://rss.nodeseek.com/",
+      "min_replies": 0,
+      "min_views": 0
+    }
+  ],
+  "include_keywords": [],
+  "exclude_keywords": [],
+  "urgent_keywords": [
+    "限时",
+    "截止",
+    "免费",
+    "福利",
+    "抽奖",
+    "羊毛",
+    "优惠码",
+    "兑换码",
+    "free",
+    "giveaway",
+    "deadline",
+    "limited time",
+    "coupon",
+    "promo code"
+  ],
+  "min_replies": 20,
+  "min_views": 1000,
+  "warming_min_reply_delta": 15,
+  "warming_min_view_delta": 800,
+  "max_age_hours": 72,
+  "urgent_max_age_hours": 48,
+  "urgent_min_replies": 3,
+  "urgent_min_views": 300,
+  "warming_max_age_hours": 168,
+  "cooldown_hours": 6,
+  "limit": 20
+}
